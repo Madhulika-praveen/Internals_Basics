@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/02006d9a193845c49c452a61987a9733/artifacts
+end_time: 1777866834006
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 02006d9a193845c49c452a61987a9733
+run_name: selective-crane-540
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866833915
+status: 3
+tags: []
+user_id: srividya

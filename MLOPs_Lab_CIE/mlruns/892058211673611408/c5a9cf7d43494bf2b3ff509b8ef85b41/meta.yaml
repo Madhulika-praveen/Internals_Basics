@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/c5a9cf7d43494bf2b3ff509b8ef85b41/artifacts
+end_time: 1777866833383
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: c5a9cf7d43494bf2b3ff509b8ef85b41
+run_name: dapper-calf-130
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866833291
+status: 3
+tags: []
+user_id: srividya

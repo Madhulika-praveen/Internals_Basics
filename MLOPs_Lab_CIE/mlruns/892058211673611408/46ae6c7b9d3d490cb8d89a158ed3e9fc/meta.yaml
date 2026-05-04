@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/46ae6c7b9d3d490cb8d89a158ed3e9fc/artifacts
+end_time: 1777866833551
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 46ae6c7b9d3d490cb8d89a158ed3e9fc
+run_name: sedate-ape-75
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866833385
+status: 3
+tags: []
+user_id: srividya

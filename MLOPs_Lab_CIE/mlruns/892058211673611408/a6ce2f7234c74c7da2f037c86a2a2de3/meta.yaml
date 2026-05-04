@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/a6ce2f7234c74c7da2f037c86a2a2de3/artifacts
+end_time: 1777866222101
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: a6ce2f7234c74c7da2f037c86a2a2de3
+run_name: Ridge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866222086
+status: 3
+tags: []
+user_id: srividya

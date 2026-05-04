@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/29228d7f8ae84c72a531ae7bb7cfe6ff/artifacts
+end_time: 1777866832577
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 29228d7f8ae84c72a531ae7bb7cfe6ff
+run_name: ambitious-cub-17
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866832410
+status: 3
+tags: []
+user_id: srividya

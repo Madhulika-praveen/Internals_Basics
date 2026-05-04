@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/6869e19a5c684eee87a46f6d6b135c26/artifacts
+end_time: 1777866833234
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 6869e19a5c684eee87a46f6d6b135c26
+run_name: mysterious-tern-48
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866833070
+status: 3
+tags: []
+user_id: srividya

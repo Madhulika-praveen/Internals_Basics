@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/1da5e9b77d0144aeb464b60282d76770/artifacts
+end_time: 1777866834171
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 1da5e9b77d0144aeb464b60282d76770
+run_name: tuning-pipewatch
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866832249
+status: 3
+tags: []
+user_id: srividya

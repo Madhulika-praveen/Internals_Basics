@@ -1,0 +1,12 @@
+{
+  "image_name": "pipewatch-predictor",
+  "image_tag": "v1",
+  "base_image": "python:3.12-slim",
+  "test_input": {
+    "pipe_age_years": 26,
+    "flow_rate_lph": 2379.0,
+    "moisture_pct": 61.2,
+    "wall_thickness_mm": 11.0
+  },
+  "prediction": 58.55101071206536
+}

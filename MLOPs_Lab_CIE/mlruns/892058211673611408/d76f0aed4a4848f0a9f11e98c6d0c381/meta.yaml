@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/d76f0aed4a4848f0a9f11e98c6d0c381/artifacts
+end_time: 1777866222136
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: d76f0aed4a4848f0a9f11e98c6d0c381
+run_name: GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866222102
+status: 3
+tags: []
+user_id: srividya

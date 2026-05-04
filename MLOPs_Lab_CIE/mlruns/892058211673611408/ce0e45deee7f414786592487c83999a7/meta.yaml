@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/ce0e45deee7f414786592487c83999a7/artifacts
+end_time: 1777866833606
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: ce0e45deee7f414786592487c83999a7
+run_name: sassy-hen-971
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866833552
+status: 3
+tags: []
+user_id: srividya

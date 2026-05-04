@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/66f359c3516943b28be6eb260b5d97e4/artifacts
+end_time: 1777866832313
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 66f359c3516943b28be6eb260b5d97e4
+run_name: fearless-ray-792
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866832255
+status: 3
+tags: []
+user_id: srividya

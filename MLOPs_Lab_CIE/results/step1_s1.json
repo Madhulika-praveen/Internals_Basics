@@ -1,0 +1,20 @@
+{
+    "experiment_name": "pipewatch-corrosion-risk-score",
+    "models": [
+        {
+            "name": "Ridge",
+            "mae": 10.34547413591128,
+            "rmse": 10.751858883891996,
+            "r2": 0.22798744406416183
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 12.566846135466553,
+            "rmse": 13.881838214974902,
+            "r2": -0.28691899033077317
+        }
+    ],
+    "best_model": "Ridge",
+    "best_metric_name": "rmse",
+    "best_metric_value": 10.751858883891996
+}

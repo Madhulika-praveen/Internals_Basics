@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/bac287c5048b4a4c97886921f57a4497/artifacts
+end_time: 1777866832916
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: bac287c5048b4a4c97886921f57a4497
+run_name: hilarious-newt-667
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866832740
+status: 3
+tags: []
+user_id: srividya

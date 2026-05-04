@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/9b0dcbc6033144e2ba9b459563593122/artifacts
+end_time: 1777866832409
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 9b0dcbc6033144e2ba9b459563593122
+run_name: whimsical-perch-703
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866832315
+status: 3
+tags: []
+user_id: srividya

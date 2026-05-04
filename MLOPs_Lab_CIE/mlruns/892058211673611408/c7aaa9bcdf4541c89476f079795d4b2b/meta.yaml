@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/c7aaa9bcdf4541c89476f079795d4b2b/artifacts
+end_time: 1777866833290
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: c7aaa9bcdf4541c89476f079795d4b2b
+run_name: zealous-shrimp-430
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866833236
+status: 3
+tags: []
+user_id: srividya

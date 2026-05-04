@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/da9db72f51ca49f78d28e999916608c5/artifacts
+end_time: 1777866833068
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: da9db72f51ca49f78d28e999916608c5
+run_name: wistful-rat-77
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866832973
+status: 3
+tags: []
+user_id: srividya

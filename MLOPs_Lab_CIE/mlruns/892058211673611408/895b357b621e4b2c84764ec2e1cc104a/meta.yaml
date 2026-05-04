@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/895b357b621e4b2c84764ec2e1cc104a/artifacts
+end_time: 1777866832972
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 895b357b621e4b2c84764ec2e1cc104a
+run_name: traveling-dog-569
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866832917
+status: 3
+tags: []
+user_id: srividya

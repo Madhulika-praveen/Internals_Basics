@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/srividya/Desktop/MLOPs_Lab_CIE/mlruns/892058211673611408/1997188c306345e79393ba4f70723fff/artifacts
+end_time: 1777866832738
+entry_point_name: ''
+experiment_id: '892058211673611408'
+lifecycle_stage: active
+run_id: 1997188c306345e79393ba4f70723fff
+run_name: caring-penguin-484
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866832639
+status: 3
+tags: []
+user_id: srividya
